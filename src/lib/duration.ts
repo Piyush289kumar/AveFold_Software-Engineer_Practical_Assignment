@@ -1,0 +1,3 @@
+export function monthDiff(start: Date, end: Date): number { return Math.max(0, (end.getFullYear()-start.getFullYear())*12 + end.getMonth()-start.getMonth()); }
+export function formatMonths(months: number): string { const years=Math.floor(Math.max(0,months)/12), rest=Math.max(0,months)%12; return [years?`${years} Yr`:null,rest?`${rest} Mo`:null].filter(Boolean).join(' ') || '0 Mo'; }
+export function experienceLabel(now = new Date()): string { const startup=monthDiff(new Date(2025,1,1),new Date(2026,2,1)); const mnc=monthDiff(new Date(2026,2,1),now); return `${formatMonths(startup)} Startup + ${formatMonths(mnc)} MNC`; }

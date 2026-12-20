@@ -1,0 +1,2 @@
+'use client';import {motion,useReducedMotion} from 'framer-motion';
+export function Background3D(){const reduced=useReducedMotion();return <div aria-hidden="true" className="background3d"><div className="mesh"/><div className="grid-plane"/>{[0,1,2].map((n)=><motion.i key={n} className={`orb orb-${n}`} animate={reduced?{}:{y:[0,-18,0],x:[0,n%2?8:-8,0],opacity:[.45,.8,.45]}} transition={{duration:7+n*2,repeat:Infinity,ease:'easeInOut',delay:n*.4}}/>)}</div>}

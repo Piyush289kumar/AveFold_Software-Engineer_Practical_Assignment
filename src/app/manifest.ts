@@ -1,0 +1,1 @@
+import type {MetadataRoute} from 'next';export default function manifest():MetadataRoute.Manifest{return {name:'Piyush Raikwar — Software Engineer',short_name:'Piyush Raikwar',description:'Software Engineer profile and portfolio',start_url:'/',display:'standalone',background_color:'#fff5f5',theme_color:'#dc2626'}}
